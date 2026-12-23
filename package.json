@@ -1,6 +1,6 @@
 {
 	"name": "@swarmhit/n8n-nodes-swarmhit",
-	"version": "0.1.1",
+	"version": "0.1.2",
 	"description": "n8n nodes for Swarmhit: start workflows on replies, connections and lead changes, and manage campaigns, leads and inbox chats",
 	"license": "MIT",
 	"homepage": "https://docs.swarmhit.com",
