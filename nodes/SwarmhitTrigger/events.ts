@@ -100,17 +100,6 @@ export const eventOptions: INodePropertyOptions[] = [
 		description: 'A lead used the unsubscribe link in a campaign email',
 	},
 	{
-		name: 'Integration Stopped Working',
-		value: 'integration.failed',
-		description:
-			"The workspace's own ElevenLabs account refuses its voice notes, which wait until it works again",
-	},
-	{
-		name: 'Integration Working Again',
-		value: 'integration.recovered',
-		description: "The workspace's own ElevenLabs account works again",
-	},
-	{
 		name: 'Lead Deleted',
 		value: 'lead.deleted',
 		description: 'A lead was deleted from the workspace',
