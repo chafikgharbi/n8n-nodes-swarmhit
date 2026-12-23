@@ -1,0 +1,10 @@
+{
+	"node": "@swarmhit/n8n-nodes-swarmhit.swarmhit",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Sales", "Marketing & Content", "Communication"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://docs.swarmhit.com" }],
+		"primaryDocumentation": [{ "url": "https://docs.swarmhit.com" }]
+	}
+}
